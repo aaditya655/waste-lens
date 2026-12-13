@@ -1,0 +1,337 @@
+{
+  "Kathmandu": {
+    "plastic_pet": {
+      "bin": "Dry recyclables / scrap dealer",
+      "color": "#1f6fd1",
+      "note": "Rinse, crush, and give to a kabadiwala or ward collection point."
+    },
+    "plastic_hdpe": {
+      "bin": "Dry recyclables / scrap dealer",
+      "color": "#1f6fd1",
+      "note": "Rinse and sell or hand over to a local scrap dealer."
+    },
+    "plastic_other": {
+      "bin": "Dry recyclables / scrap dealer",
+      "color": "#1f6fd1",
+      "note": "Clean soft plastics can go to scrap dealers; dirty film goes to general waste."
+    },
+    "paper": {
+      "bin": "Dry recyclables / scrap dealer",
+      "color": "#1f6fd1",
+      "note": "Keep dry; scrap dealers buy paper by weight."
+    },
+    "cardboard": {
+      "bin": "Dry recyclables / scrap dealer",
+      "color": "#1f6fd1",
+      "note": "Flatten and keep dry."
+    },
+    "glass": {
+      "bin": "Glass bottle buyback",
+      "color": "#2e9e5b",
+      "note": "Bottles are often bought back by scrap dealers; wrap broken glass."
+    },
+    "aluminum": {
+      "bin": "Metal scrap dealer",
+      "color": "#e0b400",
+      "note": "Cans have good scrap value; crush and sell."
+    },
+    "steel": {
+      "bin": "Metal scrap dealer",
+      "color": "#e0b400",
+      "note": "Rinse tins and sell to a scrap dealer."
+    },
+    "organic": {
+      "bin": "Green / wet waste",
+      "color": "#2e9e5b",
+      "note": "Compost at home or put in the wet-waste bin."
+    },
+    "textile": {
+      "bin": "Reuse / donate",
+      "color": "#e67e22",
+      "note": "Donate wearable items; rags can be reused at home."
+    },
+    "electronics": {
+      "bin": "E-waste collection",
+      "color": "#c0392b",
+      "note": "Do not bin. Take to an e-waste collection point or repair shop."
+    },
+    "hazardous": {
+      "bin": "Hazardous drop-off",
+      "color": "#c0392b",
+      "note": "Keep away from other waste and take to a pharmacy, hospital or e-waste point."
+    },
+    "general": {
+      "bin": "General waste",
+      "color": "#333333",
+      "note": "Residual waste; goes to the municipal collection."
+    }
+  },
+  "London": {
+    "plastic_pet": {
+      "bin": "Mixed recycling",
+      "color": "#1f6fd1",
+      "note": "Rinse, replace the cap, and put in the mixed recycling."
+    },
+    "plastic_hdpe": {
+      "bin": "Mixed recycling",
+      "color": "#1f6fd1",
+      "note": "Rinse and put in mixed recycling."
+    },
+    "plastic_other": {
+      "bin": "Check local council",
+      "color": "#1f6fd1",
+      "note": "Rigid tubs and trays usually go in mixed recycling; plastic film often does not."
+    },
+    "paper": {
+      "bin": "Mixed recycling",
+      "color": "#1f6fd1",
+      "note": "Keep dry and clean."
+    },
+    "cardboard": {
+      "bin": "Mixed recycling",
+      "color": "#1f6fd1",
+      "note": "Flatten boxes."
+    },
+    "glass": {
+      "bin": "Glass recycling",
+      "color": "#2e9e5b",
+      "note": "Rinse; lids can go in mixed recycling."
+    },
+    "aluminum": {
+      "bin": "Mixed recycling",
+      "color": "#1f6fd1",
+      "note": "Rinse and crush cans."
+    },
+    "steel": {
+      "bin": "Mixed recycling",
+      "color": "#1f6fd1",
+      "note": "Rinse tins."
+    },
+    "organic": {
+      "bin": "Food waste caddy",
+      "color": "#2e9e5b",
+      "note": "Use the food waste bin; no plastic bags unless compostable."
+    },
+    "textile": {
+      "bin": "Textile bank / charity",
+      "color": "#e67e22",
+      "note": "Donate clean items to charity shops or clothing banks."
+    },
+    "electronics": {
+      "bin": "WEEE recycling point",
+      "color": "#c0392b",
+      "note": "Take to a household recycling centre or retailer take-back."
+    },
+    "hazardous": {
+      "bin": "Household recycling centre",
+      "color": "#c0392b",
+      "note": "Take batteries and chemicals to a recycling centre."
+    },
+    "general": {
+      "bin": "Black bin (residual)",
+      "color": "#333333",
+      "note": "General waste."
+    }
+  },
+  "New York": {
+    "plastic_pet": {
+      "bin": "Blue bin (MGP)",
+      "color": "#1f6fd1",
+      "note": "Empty and rinse; caps on."
+    },
+    "plastic_hdpe": {
+      "bin": "Blue bin (MGP)",
+      "color": "#1f6fd1",
+      "note": "Empty and rinse."
+    },
+    "plastic_other": {
+      "bin": "Blue bin (MGP)",
+      "color": "#1f6fd1",
+      "note": "Rigid plastics only; no film or bags."
+    },
+    "paper": {
+      "bin": "Green bin (paper)",
+      "color": "#2e9e5b",
+      "note": "Keep dry and clean."
+    },
+    "cardboard": {
+      "bin": "Green bin (paper)",
+      "color": "#2e9e5b",
+      "note": "Flatten and bundle."
+    },
+    "glass": {
+      "bin": "Blue bin (MGP)",
+      "color": "#1f6fd1",
+      "note": "Empty and rinse bottles and jars."
+    },
+    "aluminum": {
+      "bin": "Blue bin (MGP)",
+      "color": "#1f6fd1",
+      "note": "Empty cans and foil trays."
+    },
+    "steel": {
+      "bin": "Blue bin (MGP)",
+      "color": "#1f6fd1",
+      "note": "Empty and rinse cans."
+    },
+    "organic": {
+      "bin": "Brown bin (organics)",
+      "color": "#e67e22",
+      "note": "Use the curbside organics bin where available."
+    },
+    "textile": {
+      "bin": "Textile donation",
+      "color": "#e67e22",
+      "note": "Donate via a drop box or Refashion NYC."
+    },
+    "electronics": {
+      "bin": "E-cycle NYC",
+      "color": "#c0392b",
+      "note": "Do not bin. Use e-waste pickup or a drop-off."
+    },
+    "hazardous": {
+      "bin": "SAFE Disposal event",
+      "color": "#c0392b",
+      "note": "Take to a SAFE event or drop-off site."
+    },
+    "general": {
+      "bin": "Black bag (trash)",
+      "color": "#333333",
+      "note": "General waste."
+    }
+  },
+  "Berlin": {
+    "plastic_pet": {
+      "bin": "Gelbe Tonne",
+      "color": "#e0b400",
+      "note": "Deposit bottles go back to the supermarket (Pfand); others go in the yellow bin."
+    },
+    "plastic_hdpe": {
+      "bin": "Gelbe Tonne",
+      "color": "#e0b400",
+      "note": "Empty; no need to wash perfectly."
+    },
+    "plastic_other": {
+      "bin": "Gelbe Tonne",
+      "color": "#e0b400",
+      "note": "Packaging only."
+    },
+    "paper": {
+      "bin": "Blaue Tonne",
+      "color": "#1f6fd1",
+      "note": "Paper and cardboard only."
+    },
+    "cardboard": {
+      "bin": "Blaue Tonne",
+      "color": "#1f6fd1",
+      "note": "Flatten."
+    },
+    "glass": {
+      "bin": "Glascontainer",
+      "color": "#2e9e5b",
+      "note": "Sort by colour at the glass container."
+    },
+    "aluminum": {
+      "bin": "Gelbe Tonne",
+      "color": "#e0b400",
+      "note": "Empty cans; deposit cans go to Pfand machines."
+    },
+    "steel": {
+      "bin": "Gelbe Tonne",
+      "color": "#e0b400",
+      "note": "Empty tins."
+    },
+    "organic": {
+      "bin": "Biotonne",
+      "color": "#2e9e5b",
+      "note": "Food scraps and garden waste."
+    },
+    "textile": {
+      "bin": "Altkleidercontainer",
+      "color": "#e67e22",
+      "note": "Clean, wearable textiles in the container."
+    },
+    "electronics": {
+      "bin": "BSR Recyclinghof",
+      "color": "#c0392b",
+      "note": "Take to a recycling yard or a shop take-back."
+    },
+    "hazardous": {
+      "bin": "Schadstoffmobil / BSR",
+      "color": "#c0392b",
+      "note": "Use the hazardous waste collection."
+    },
+    "general": {
+      "bin": "Restmüll",
+      "color": "#333333",
+      "note": "Residual waste."
+    }
+  },
+  "Mumbai": {
+    "plastic_pet": {
+      "bin": "Dry waste",
+      "color": "#1f6fd1",
+      "note": "Rinse and keep in the dry waste bin; waste pickers collect it."
+    },
+    "plastic_hdpe": {
+      "bin": "Dry waste",
+      "color": "#1f6fd1",
+      "note": "Rinse and keep dry."
+    },
+    "plastic_other": {
+      "bin": "Dry waste",
+      "color": "#1f6fd1",
+      "note": "Clean plastics only."
+    },
+    "paper": {
+      "bin": "Dry waste",
+      "color": "#1f6fd1",
+      "note": "Keep dry."
+    },
+    "cardboard": {
+      "bin": "Dry waste",
+      "color": "#1f6fd1",
+      "note": "Flatten."
+    },
+    "glass": {
+      "bin": "Dry waste (careful)",
+      "color": "#1f6fd1",
+      "note": "Wrap broken glass in paper and label it."
+    },
+    "aluminum": {
+      "bin": "Dry waste",
+      "color": "#1f6fd1",
+      "note": "Crush cans."
+    },
+    "steel": {
+      "bin": "Dry waste",
+      "color": "#1f6fd1",
+      "note": "Rinse tins."
+    },
+    "organic": {
+      "bin": "Wet waste",
+      "color": "#2e9e5b",
+      "note": "Food waste goes in the green wet-waste bin."
+    },
+    "textile": {
+      "bin": "Donate / dry waste",
+      "color": "#e67e22",
+      "note": "Donate wearable items."
+    },
+    "electronics": {
+      "bin": "E-waste collection",
+      "color": "#c0392b",
+      "note": "Give to an authorised e-waste collector."
+    },
+    "hazardous": {
+      "bin": "Hazardous / sanitary",
+      "color": "#c0392b",
+      "note": "Keep separate; wrap and label."
+    },
+    "general": {
+      "bin": "Mixed / reject waste",
+      "color": "#333333",
+      "note": "Residual waste."
+    }
+  }
+}

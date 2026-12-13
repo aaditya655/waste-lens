@@ -1,0 +1,55 @@
+{
+  "_note": "Demo factors: kg CO2e saved per kg when recycled/composted properly instead of landfilled. Rough, not audited.",
+  "plastic_pet": {
+    "label": "PET plastic (#1)",
+    "kg_co2e_saved_per_kg": 1.5
+  },
+  "plastic_hdpe": {
+    "label": "HDPE plastic (#2)",
+    "kg_co2e_saved_per_kg": 1.2
+  },
+  "plastic_other": {
+    "label": "Other plastic",
+    "kg_co2e_saved_per_kg": 0.6
+  },
+  "paper": {
+    "label": "Paper",
+    "kg_co2e_saved_per_kg": 0.9
+  },
+  "cardboard": {
+    "label": "Cardboard",
+    "kg_co2e_saved_per_kg": 0.8
+  },
+  "glass": {
+    "label": "Glass",
+    "kg_co2e_saved_per_kg": 0.3
+  },
+  "aluminum": {
+    "label": "Aluminum",
+    "kg_co2e_saved_per_kg": 9.0
+  },
+  "steel": {
+    "label": "Steel / tin",
+    "kg_co2e_saved_per_kg": 1.5
+  },
+  "organic": {
+    "label": "Food / garden waste",
+    "kg_co2e_saved_per_kg": 0.5
+  },
+  "textile": {
+    "label": "Textiles",
+    "kg_co2e_saved_per_kg": 3.0
+  },
+  "electronics": {
+    "label": "Electronics",
+    "kg_co2e_saved_per_kg": 2.0
+  },
+  "hazardous": {
+    "label": "Hazardous",
+    "kg_co2e_saved_per_kg": 0.5
+  },
+  "general": {
+    "label": "General waste",
+    "kg_co2e_saved_per_kg": 0.0
+  }
+}
